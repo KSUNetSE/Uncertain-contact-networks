@@ -1,6 +1,6 @@
 # Weighted contact networks and epidemic ABC
 
-Standalone reproduction code for the main manuscript and supplementary material. The synthetic study generates its data; the empirical application reads the two supplied Site 2 CSV files.
+Reproduction code for the main manuscript and supplementary material. The synthetic study generates its data. The empirical application reads the two supplied Site 2 CSV files.
 
 ## Run
 
@@ -13,19 +13,19 @@ python run_synthetic.py
 python run_application.py
 ```
 
-Both scripts use every CPU by default, up to 60; pass `--workers 60` to choose the number. Each worker uses one thread.
+Both scripts use every CPU by default, up to 60; pass `--workers N` to choose the number.
 
 ## Contents
 
 - `src/`: entry points, the two studies, the shared DeepSets summary, plots, and the multiprocessing helper.
 - `data/`: the two raw Site 2 input CSV files.
-- `results/`: PDF figures and the text reports `synthetic_results.txt` and `application_results.txt`. Rerunning replaces them.
+- `results/`: Figures and the text reports `synthetic_results.txt` and `application_results.txt`.
 
 ## Synthetic study
 
-The runner covers the six main settings, the alternative network structures, the summary-statistic comparison (computed on the same networks and simulations as the main study), and the contact-intensity diagnostic.
+The runner covers the six main settings, the alternative network structures, the summary-statistic comparison, and the contact-intensity diagnostic.
 
-The two runners generate 21 analysis figures. The methodological workflow figure is maintained separately.
+The two runners generate 21 analysis figures.
 
 | PDF | Manuscript use |
 | --- | --- |
